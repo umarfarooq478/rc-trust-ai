@@ -168,3 +168,68 @@ Limit of this test: it varies weights, not my subjective scores. For example, if
   - Neider: Temporal-Causal Inference for RL (2609.07461); Making Embodied AI Reliable (2606.03593); Assuring Learning-Enabled CPS with Foundation Models (2610.39547); Decentralizing MARL with Temporal Causal Information; Using LLMs to Automate RL with Reward Machines.
 - **Rule for Task 4:** every gap that touches failure attribution must be checked against the papers in Section 3 and reported with the closest prior work.
 - **Plan reminder:** Task 4 outputs 10–15 gaps in the GAP REGISTER (Gap | Group | Evidence | Still open? | Link to GenAI / multi-agent / CARMA | Novelty 1–5).
+
+---
+
+# ADDENDUM (2026-12-01): your answers and the CARMA paper
+This addendum was added to Task 3 after you replied with the open items and attached the paper. The body above is unchanged; where this addendum conflicts with it, **this addendum wins**.
+
+## A1. Answers received
+
+| Item | Your answer | Effect |
+|---|---|---|
+| Enrollment | FAST-NUCES Islamabad | **Eligible**: not enrolled at Bochum, Dortmund or Duisburg-Essen. My assumption in Section 2 was right. |
+| Topics to avoid | None | No change. |
+| Weight-space paper | "I haven't written any weight space paper yet." | **Correction to the brief**, which said you were co-authoring one targeting NeurIPS. I will **not** cite it in any pitch or form text. Task 3 had only counted it as modest evidence of LLM skill, so scores don't move. |
+| CARMA | Paper attached (14 pages, single author, not submitted to a venue) | Read in full; see A2. |
+
+## A2. What CARMA actually is (from the PDF)
+Title: *CARMA: Candidate-based Attribution of Root Failures in LLM Multi-Agent Systems*, M. U. Farooq, FAST-NUCES (page 1).
+
+- **Acronym correction.** The brief called it "Cascade-Aware Root Cause Analysis". In the paper, CARMA = *Candidate-based Attribution of Root failures in Multi-Agent systems*, and "Cascade-Aware" appears only in one component (CARR, *Cascade-Aware Root Resolution*). I had been describing it as a cascade-tracing method. **That description was wrong.** The core is an evaluation protocol plus a candidate-scoring method.
+- **Parts:** (1) a controlled reproduction of the Who&When All-at-Once judge (52.4% agent / 14.3% step vs published 54.3% / 12.5%); (2) **DCS**, one LLM call returning a scored list of candidate error steps over a numbered log; (3) **CARR**, a deterministic re-ranker using an artifact-provenance graph; (4) **CARMA-Cascade**, Who&When logs with one injected later error.
+- **Main results** (Tables VI–X): DCS raises strict step accuracy from 14.3% to 40.5% on 126 logs (ministral-14b). But numbering the log alone gives +16.7 of those points, and DCS's remaining gain over numbered All-at-Once is **not significant for the stronger judge** (+9.5, p = 0.065). Clearest benefit: resistance to a distracting later error (injected step chosen in 5.4% of logs vs 45.9% for numbered All-at-Once). On long hand-crafted logs, all methods sit near 3.5–5.3% step accuracy.
+- **Negative result:** CARR never changes DCS's top-1, because the judge's probabilities are over-confident (calibration error 0.38). Flattening the probabilities does not help either.
+- **Setup:** Mistral models via a free API tier, no GPU, Python standard library, pre-registration file, paired bootstrap and McNemar tests, Holm correction, a run-to-run variability check (15 of 20 predictions repeat).
+- **Stated future work (page 13):** calibrate DCS probabilities or give provenance to the judge before it scores; evaluate on longer, naturally multi-error traces with stronger judges and several runs; test the candidate list as a rollback schedule in a system that can re-execute.
+- **Repository:** the abstract names `github.com/umarfarooq478/traid-mas` for code, data and results. You told me earlier you could share "results and write-up only". **Please confirm which is true.** I have not opened that repository (it is outside this session's scope).
+
+## A3. Blunt assessment of CARMA as your hook
+**Strengths:** unusually careful for a course project: it reproduces a published baseline, finds an indexing artefact in the official protocol (the judge never predicts step 0, where 20 of 126 decisive errors lie), controls for numbering, reports a negative result honestly, and pre-registers its hyperparameters. That is the style of Zafar's and Singh's groups.
+**Weaknesses a host will notice:**
+1. The headline method gain is mostly numbering; DCS beyond numbering is not significant for the stronger judge.
+2. Only small open-weight judges (14B and a Nemo model) through a rate-limited API; no GPT-4-class judge; the hand-crafted subset is at the floor.
+3. The cascade test uses synthetic, independent injected errors, so it does not test separating a root from its symptoms (the paper says so).
+4. **Related work is incomplete.** As I read the reference list, it does not cite these 2026 papers on the same task: [AgentTrace](https://arxiv.org/abs/2603.14688) (causal graphs, cascading effects), [VerifyMAS](https://arxiv.org/abs/2605.17467), [StepFinder](https://arxiv.org/abs/2606.03467), [DuoTrace / "Cascade Failure Attribution"](https://arxiv.org/abs/2608.29646), [DeFA](https://arxiv.org/abs/2610.01256). It does cite A2P, FAMAS, RAFFLES, AgenTracer, Conformal Agent Error Attribution, DoVer and Seeing the Whole Elephant. Abstracts of the first, second-from-last (DuoTrace) and TraceElephant were read; the others are titles only.
+5. It is a single-author course paper, and one early-2026 tracer, AgentTrace, targets the same cascading-diagnosis problem.
+
+**What this means for the pitch:** lead with *rigorous evaluation of failure attribution plus calibration of judge confidence*, not "a better attribution method". Do not claim state of the art.
+
+## A4. Effect on the scores
+The paper is evidence about your skills and about how CARMA aligns with each group, so I changed three scores. Everything else is as above.
+
+| Group | Criterion | Before → after | Reason |
+|---|---|---|---|
+| Zafar | Interest | 23 → **24** | CARMA is about calibrated judgement of agent failures and explanation reliability, which matches AISOC's trust-calibration and "Lost in Delegation" themes closely |
+| Zafar | Skill fit | 13 → **14** | The paper shows the statistical evaluation style the group uses (paired tests, controls, bootstraps) |
+| Neider | Skill fit | 11 → **9** | The paper contains no formal component; your formal-methods claim rests on the weakly-hard course project, and your demonstrated work is empirical |
+
+**Revised totals:** Zafar **91**, Singh 79, Habernal 76, Neider **73**, Köbis 64, Wischnewski 63, Mayer 61, Pauly 49.
+**Sensitivity re-run (±5 on each of the six weights, 12 scenarios):** the top 4 is the same set in all 12, and the order (Zafar, Singh, Habernal, Neider) does not change in any scenario. 5th place is at least 9 points behind 4th. Habernal now sits clearly above Neider.
+All scores remain judgment.
+
+## A5. Candidate gaps raised by the CARMA paper itself (inputs for Task 4)
+Checked against the one paper I opened: [Conformal Agent Error Attribution](https://arxiv.org/abs/2605.06788) (Feng et al., 7 May 2026; abstract read). It gives finite-sample, distribution-free coverage guarantees for contiguous sets of steps and uses the sets to **roll back** a multi-agent system. So the first and third gaps below are **partly covered already**, and Task 4 must measure what remains.
+1. **Calibration of judge confidence in failure attribution** (ECE 0.38 in your paper). Conformal sets already give coverage guarantees; what is open is the gap between a calibrated **point** attribution and conformal sets, and whether calibration survives cascading errors. Fits Neider (guarantees), Zafar (calibration), Pauly (uncertainty). *Novelty: reduced by the conformal paper.*
+2. **Naturally occurring multi-error traces and stronger judges**: not addressed by your paper; I have not yet searched for others. Fits Zafar and Singh.
+3. **Measured recovery (rollback with re-execution)**: the conformal paper already reports rollback; what your paper adds is an offline schedule comparison. Task 4 should find what remains (cost of wasted re-execution, rollback under multiple errors).
+4. **Faithfulness of the judge's rationale for an attribution**: not found in the papers I have read. Fits Zafar and Habernal (concept-level faithfulness).
+5. **Human trust in attribution outputs** (a ranked list vs a single answer): not searched yet. Fits Wischnewski and Mayer (reserve groups).
+
+**Reference error in your paper:** ref [14] prints the arXiv number as 2606.06788, which resolves to an unrelated paper ("Explain Like I'm 5 or Whatever I Choose…"). The conformal paper's real ID is **2605.06788**. Fix before any submission. I also noticed your paper's G3 says rollback is "rarely measured", citing [14]; [14] does measure rollback, so that sentence needs rewording.
+
+## A6. Updated handoff for Task 4
+- Top 4 unchanged: **Zafar, Singh, Habernal, Neider**; reserves: Köbis, Wischnewski.
+- Treat CARMA as an **evaluation and calibration** paper. The gap register must include extensions of A5, each checked against the 2025–2026 attribution papers in Section 3 and the five uncited ones in A3.
+- Task 4 must also check whether anyone has already published calibrated or conformal failure attribution for LLM multi-agent systems.
+- For Task 7's checklist: update CARMA's related work, decide on a stronger judge or second provider, put a preprint on arXiv before 31 Dec if your supervisor agrees, and confirm the repository's visibility.
