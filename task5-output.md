@@ -150,3 +150,25 @@ Venue pages were seen as search results, not opened in full.
 - Pitch must state honestly: CARMA is complete but unpublished (user is working on it with their supervisor); the weakly-hard real-time project is a course project; there is **no** weight-space paper (the brief's mention was wrong; do not cite it).
 - Resolve compute and code-sharing wording before writing.
 - Application documents needed: CV, transcript, motivation letter (max 2 pages, English PDFs). Deadline 31 Dec 2026; today is 2026-12-09.
+
+---
+
+## ADDENDUM A1 (2026-12-09): answers received after Task 5 was written
+
+The body above is unchanged. This addendum overrides it where they differ.
+
+**Answers from the user.**
+- Compute: GPT API credits will be available. No GPU access stated.
+- CARMA code and data: can be shared; the repository also includes reproduction of the baselines. This replaces the earlier "results and write-up only" answer.
+- Stay: summer 2027.
+- Supervisor: allows a CARMA-based pitch to a new group.
+
+**Effect on the topics.**
+- T1: feasibility up. API-based orchestrators and executors are enough for the delegation pipelines, and mixing model families (Task 4, G2) becomes cheap to add. Without a GPU, skip any fine-tuning or open-weight 7–14B work unless the host provides hardware. New risk: closed-model versions can change or be retired, so pin model names and dates and save all raw traces. Judgement total 21 → 22.
+- T2: feasibility up slightly because the CARMA tracing code and baselines can be reused as is. Judgement total 18 → 19. The user-study risk is unchanged.
+- T3: unchanged (15). Its neighbours stay crowded.
+- Ranking and recommendation unchanged: primary T1 (Zafar), backup T2 (Singh), third T3 (Neider).
+
+**Effect on venues.** A summer 2027 stay most likely misses the ICML 2027 workshop deadline if it follows the 2026 pattern (24 Apr suggested) [inference, 2027 date not announced]. ACL-family workshop deadlines are set per workshop and not yet announced, so they may or may not be reachable. Later-2027 workshops (NeurIPS 2027, EMNLP 2027) are the likelier targets; their calls are not out yet [UNVERIFIED]. A main-track submission after the stay is the fallback.
+
+**Still open.** Exact stay dates; whether the repository is public (the user says code can be shared, not that it is public); GPU access at the host; ethics requirements for the T2 study.
