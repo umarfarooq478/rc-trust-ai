@@ -1,0 +1,22 @@
+Muhammad Umar Farooq  |  Islamabad, Pakistan  |  i267832@isb.nu.edu.pk  |  github.com/umarfarooq478
+Motivation letter: RC Trust Internship Program 2027 (1 June – 30 August 2027). Host group: Prof. Jat Singh, Compliant and Accountable Systems.
+Dear Selection Committee,
+
+
+Neumann and Singh argue in AI Safety Evaluations Need To Consider Cascading Effects that errors in one component of an AI system travel through the components around it, so a single-pathway audit can miss them, and that audits need ways to track data flow and transformations across component interaction points. The paper is a position paper. I would like to help turn that argument into something that can be measured on real multi-agent LLM pipelines, and I believe my own research gives me a concrete way to start.
+
+
+My work, CARMA: Candidate-based Attribution of Root Failures in LLM Multi-Agent Systems (complete manuscript, not yet submitted), studies how a failure in a multi-agent system spreads: the step that exposes a failure is usually not the step that caused it. I reproduced the Who&When All-at-Once judge under a fixed protocol, within two points of published numbers (52.4% agent, 14.3% step accuracy). I built a test set in which one later error is injected into each log, and showed that my scored-candidate method reduces how often the judge blames that injected step (45.9% and 33.3% down to 5.4% and 14.4%, p < 0.001). It also holds a decisive step in its candidate list for 85% of logs. I must be honest about the limits: much of the step-accuracy gain comes from numbering the log, and my provenance-graph re-ranking did not change the stronger judge's prediction because the model's confidence was badly calibrated (calibration error 0.38). So the tracing is useful, while the diagnosis it produces needs care in how it is shown to a reviewer.
+
+
+Proposed project. I would define a component graph and handoff record for a multi-agent pipeline, measure how far an upstream error propagates through it using replay (changing one component's output and observing what downstream outputs change), and turn the result into an audit artefact a reviewer can read, in the spirit of the supply-chain and audit directions in your group's paper. I would check the artefact with an informal expert walk-through, with no study of participants, so no ethics approval is needed within a 90-day stay. Over about 13 weeks the outputs would be an audit protocol, open traces and a short paper. The work needs API models only, which I will arrange myself.
+
+
+Why me. I have three years of industry experience, including building LLM systems. At Code Huddle I built a support chat (LangChain, RAG, Pinecone) that resolved 60% of routine tickets before handing over to a human, and at CureMD, as an R&D fellow, I built a framework that evaluated patient treatment journeys against clinical guidelines. I am now at the start of an MS at FAST-NUCES Islamabad and want to turn this experience into research, with a first publication as the goal. I am comfortable with paired statistical tests and reproducible code.
+
+
+What draws me to a group working at the intersection of computer science and law is that trustworthiness is not only a model property but a question of who can check what, and how. I would be glad to learn that perspective while contributing technical measurement. My MS has just begun, so my transcript of records is from my BS; my CV lists current studies.
+
+
+Sincerely,
+Muhammad Umar Farooq
