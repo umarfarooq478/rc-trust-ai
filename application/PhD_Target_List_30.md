@@ -1,4 +1,4 @@
-# 30 Funded PhD Options for a Pakistani AI/LLM Student: Funding, PKR, Savings, Deadlines
+# 42 Funded PhD Options (30 salaried or scholarship + 12 assistantship additions) for a Pakistani AI/LLM Student
 
 Compiled 2026-12-09 for Muhammad Umar Farooq. **Read the caveats first.**
 
@@ -142,3 +142,25 @@ Format: pay and tax, tuition and perks, costs, criteria, then afterwards. Amount
 2. US F-1 visa status for Pakistani nationals (State Department).
 3. Net-pay calculators for Germany, Netherlands, Norway, Denmark (my net figures are estimates).
 4. Re-run PKR conversions at your bank's actual rate when you decide.
+
+---
+
+## Part 2: assistantship-funded additions (#31-#42)
+These are RA/TA or guaranteed-funding PhDs at US and Canadian universities plus Auckland. Same caveats as above; most US/Canada deadlines are this week. Per the agent research, Utah, UT Dallas, Stony Brook and UC Irvine look more attainable with a 2.96 BS than Georgia Tech. Savings are rough estimates on assumed costs.
+
+| # | Option | City | Stipend (local/mo) | ~PKR lakh | Est. saving (local/mo) | ~PKR lakh | Next deadline | Fit | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| 31 | Georgia Tech CS PhD (RA/TA) | Atlanta, US | USD 3,500 | 9.67 | <= USD 1,000 | <= 2.76 | 15 Dec 2026 (6 days) | Low (reach) | $3,500 is at 50% appointment, unit unconfirmed; GRE optional |
+| 32 | UT Dallas CS PhD (RA/TA) | Dallas, US | USD 1,850-2,150 | 5.11 to 5.94 | n/a | n/a | Not found officially (3rd party: 15 Dec) | Medium | Low stipend; attainable |
+| 33 | Virginia Tech CS PhD (GRA) | Blacksburg, US | USD 3,157 | 8.72 | USD 600 to 1,500 | 1.66 to 4.14 | Closed 1 Dec 2026; next ~Dec 2027 | Medium | Graduate School GRA rate; 5-year offers; costs assumed |
+| 34 | University of Utah PhD (RA/TA) | Salt Lake City, US | USD 3,065 | 8.47 | USD 600 to 1,500 | 1.66 to 4.14 | 15 Dec 2026 (6 days) | Medium | DERIVED: $13,791/term x2 / 9 months; costs assumed |
+| 35 | Stony Brook CS PhD (RA/TA) | Long Island NY, US | USD 3,083-3,250 | 8.52 to 8.98 | USD ~250 | 0.69 | 15 Dec 2026 (6 days) | Medium | Unofficial $37-39k/yr; no official figure |
+| 36 | UC Irvine CS PhD (GSR/TA) | Irvine CA, US | USD 3,174 | 8.77 | USD -500 to -200 | -1.38 to -0.55 | ~15 Jan 2027 (3rd party) | Medium | 50% FTE reading unverified; negative saving |
+| 37 | Waterloo CS PhD (RA/TA + awards) | Waterloo, CA | CAD 2,261-3,895 | 4.40 to 7.57 | CAD 526 to 2,160 | 1.02 to 4.20 | 1 Dec 2026 passed; next Fall 2028 cycle | Low-Med | Low = old floor 27,130/yr; high = 46,737/yr package |
+| 38 | UBC CS PhD (guaranteed funding) | Vancouver, CA | CAD 3,333-3,853 | 6.48 to 7.49 | CAD ~567 | 1.10 | 15 Dec 2026 (6 days) | Low-Med | $40k guaranteed; GRE not required; IELTS 7.0 |
+| 39 | Simon Fraser University CS PhD | Burnaby, CA | CAD 2,500 | 4.86 | CAD ~-266 | -0.52 | ~Jan 2027 [UNVERIFIED] | Low-Med | $30k/yr |
+| 40 | University of Alberta CS PhD (Amii) | Edmonton, CA | CAD 2,083 | 4.05 | CAD ~517 | 1.01 | ~mid-Dec 2026 [UNVERIFIED] | Medium | $25k minimum; cheaper city |
+| 41 | McMaster Computing PhD | Hamilton, CA | n/a | n/a | n/a | n/a | 28 Feb (international; 2027 unconfirmed) | Low-Med | No funding figure found |
+| 42 | University of Auckland PhD scholarship | Auckland, NZ | NZD 2,956 | 4.74 | n/a | n/a | Rolling; scholarship rounds [UNVERIFIED] | Medium | NZD 35,468/yr tax-free, 42 months; NZD rate assumed |
+
+NZD rate is assumed (USD/NZD 0.58), `[UNVERIFIED]`. Raw sources: `application/research/PhD_raw_notes_F-G.md`.
