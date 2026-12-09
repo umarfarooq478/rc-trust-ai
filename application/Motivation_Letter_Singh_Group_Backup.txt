@@ -15,7 +15,7 @@ Proposed project. I would define a component graph and handoff record for a mult
 Why me. I have three years of industry experience, including building LLM systems. At Code Huddle I built a support chat (LangChain, RAG, Pinecone) that resolved 60% of routine tickets before handing over to a human, and at CureMD, as an R&D fellow, I built a framework that evaluated patient treatment journeys against clinical guidelines. I am now at the start of an MS at FAST-NUCES Islamabad and want to turn this experience into research, with a first publication as the goal. I am comfortable with paired statistical tests and reproducible code.
 
 
-What draws me to a group working at the intersection of computer science and law is that trustworthiness is not only a model property but a question of who can check what, and how. I would be glad to learn that perspective while contributing technical measurement. My MS has just begun, so my transcript of records is from my BS; my CV lists current studies.
+What draws me to a group working at the intersection of computer science and law is that trustworthiness is not only a model property but a question of who can check what, and how. I would be glad to learn that perspective while contributing technical measurement. My MS has just begun: I expect a first-semester GPA of at least 3.67 on the 4.0 scale (an expectation, not a final result), and I will send the MS transcript as soon as it is issued. The transcript attached now is from my BS.
 
 
 Sincerely,
