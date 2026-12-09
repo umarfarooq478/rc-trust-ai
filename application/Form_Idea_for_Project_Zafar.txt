@@ -1,0 +1,11 @@
+Title: Where did the delegation fail? Attributing failures in orchestrator-executor LLM pipelines.
+
+Your group's paper Lost in Delegation (arXiv 2611.16526) shows that delegation in generative search can lower accuracy and places failures at the orchestrator-executor boundary, but it does not say which side failed in a given run. I propose to answer that.
+
+Question: in a failed delegated run, is the cause (a) executor retrieval, (b) evidence lost at the handoff, or (c) orchestrator synthesis, and does the answer hold when that component is patched?
+
+Approach: (1) log every handoff, using your delegation setups and question design; (2) get ground truth by intervention replay: keep the run history, patch only the evidence or only the synthesis, regenerate downstream; (3) compare attribution methods (an LLM judge, my CARMA candidate scoring, recent handoff-audit methods) on accuracy and calibration, and compare with direct tool use on the same questions; (4) optionally test whether passing selected evidence to the orchestrator reduces failures.
+
+Plan (13 weeks): 1-2 reproduce one paper result, fix trace format; 3-6 instrumentation and replay tool; 7-10 experiments and statistics; 11-13 write-up and release. API models only.
+
+Output: a workshop-paper draft and a small labelled set of delegation failures, released if the group agrees. I would adapt the scope to the group's ongoing work.
