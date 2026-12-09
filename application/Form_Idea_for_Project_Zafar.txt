@@ -2,7 +2,7 @@ Title: Where did it fail? Attributing failures in LLM delegation and multi-agent
 
 Starting point: your group's paper Lost in Delegation (arXiv 2611.16526) shows that delegation in generative search can lower accuracy and places failures at the orchestrator-executor boundary, but not which side failed in a given run.
 
-Broader theme: when a multi-agent LLM system fails, users and developers need to know where and what failed (which agent, which step, what kind of failure) and how sure that diagnosis is. This links to your group's work on calibrating trust in AI and on faithful explanations. My work on this is CARMA, a complete, unsubmitted study of failure attribution in multi-agent systems.
+Broader theme: when a multi-agent LLM system fails, users and developers need to know where and what failed (which agent, which step, what kind of failure) and how sure that diagnosis is. This links to your group's work on calibrating trust in AI and on faithful explanations. My work on this is CARMA, a complete study of failure attribution (planned submission to ACL 2027) in multi-agent systems.
 
 Concrete project for the stay: in failed orchestrator-executor runs, assign the cause to (a) executor retrieval, (b) evidence lost at the handoff, or (c) orchestrator synthesis, and test it by intervention: replay the run, patch only the evidence or only the synthesis, regenerate downstream. Compare attribution methods (LLM judge, CARMA, recent handoff-audit methods) on accuracy and calibration, and delegation against direct tool use on the same questions.
 
