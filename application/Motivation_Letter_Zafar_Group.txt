@@ -18,7 +18,7 @@ Proposed project. I would record every handoff in orchestrator–executor runs l
 Why me. I have three years of industry experience, including building and running LLM systems. At Code Huddle I built a support chat with LangChain, RAG and Pinecone that resolved 60% of routine tickets before escalating to a human; at CureMD, as an R&D fellow, I built an evaluation framework that checked patient treatment journeys against clinical guidelines. I also scaled event-driven systems to 7,000+ daily requests. These roles taught me to treat evaluation as a first-class engineering problem, and my MS at FAST-NUCES Islamabad, begun this fall, is where I am turning that into research. I work comfortably with paired statistical tests, controlled comparisons and reproducible code, which matches the evaluation style I see in your recent papers.
 
 
-RC Trust's blend of computer science, statistics and psychology is what attracts me; I want to learn how researchers ask whether AI can be trusted, not only how to build it. My MS has just started, so my transcript of records is from my BS; my CV lists current studies. I would be grateful for the chance to contribute and to learn from the group.
+RC Trust's blend of computer science, statistics and psychology is what attracts me; I want to learn how researchers ask whether AI can be trusted, not only how to build it. My MS has just started: I expect a first-semester GPA of at least 3.67 on the 4.0 scale (an expectation, not a final result), and I will send the MS transcript as soon as it is issued. The transcript attached now is from my BS. I would be grateful for the chance to contribute and to learn from the group.
 
 
 Sincerely,
