@@ -172,3 +172,13 @@ The body above is unchanged. This addendum overrides it where they differ.
 **Effect on venues.** A summer 2027 stay most likely misses the ICML 2027 workshop deadline if it follows the 2026 pattern (24 Apr suggested) [inference, 2027 date not announced]. ACL-family workshop deadlines are set per workshop and not yet announced, so they may or may not be reachable. Later-2027 workshops (NeurIPS 2027, EMNLP 2027) are the likelier targets; their calls are not out yet [UNVERIFIED]. A main-track submission after the stay is the fallback.
 
 **Still open.** Exact stay dates; whether the repository is public (the user says code can be shared, not that it is public); GPU access at the host; ethics requirements for the T2 study.
+
+## ADDENDUM A2 (2026-12-09): stay dates, repo, host compute, ethics
+
+Overrides the body and A1 where they differ.
+
+- **Stay:** 1 June to 30 August 2027 (user). This closes the "exact dates unknown" question.
+- **Repo:** the user will make it public when sharing is wanted. Closed.
+- **Host compute:** I searched the saved rc-trust.ai crawl (group pages, internship page, newsletters) and a web search on 2026-12-09. No page mentions GPUs, a cluster or compute provision for interns. Result: **not documented, and unanswerable without asking the program**, which the site says it does not answer for individual inquiries. Plan on no GPU: use API models only (the user will arrange personal API access for the stay if the host does not provide it). Do not promise open-weight or fine-tuning work in the pitch. T1 and T2 both run on API calls, so neither changes.
+- **Ethics approval (T2 only):** a user study with people (e.g. asking reviewers to read audit outputs) normally needs sign-off from the host university's ethics committee before any participant is recruited. That can take weeks, which does not fit 90 days. Mitigation: T2 drops the study from the plan and uses an expert walk-through (a few colleagues commenting on the artefact, no data on them), or the host mentor decides at the start. T2 feasibility stays at 3 with the study removed; T1 is unaffected because it needs no human participants.
+- **Venue timing for 1 Jun–30 Aug:** ICML 2027 workshop papers are probably due before the stay starts (2026 pattern: spring) [inference]. ACL 2027 workshops run 18–19 Aug, inside the stay, and their paper deadlines will be earlier, so they are not reachable [inference]. Realistic targets are later-2027 workshops (NeurIPS 2027, EMNLP 2027), whose calls are not out [UNVERIFIED]. This is the Task 6 assumption: work ends 30 Aug, writing continues after.
